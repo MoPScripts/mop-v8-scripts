@@ -5,14 +5,14 @@
       Masters of PixInsight (www.mastersofpixinsight.com).</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:2.0.0">
-      <package fileName="MoPV8Scripts-1.7.0.tar.gz" sha1="21b73cfb055b7b4cdcc4dfcec75251853f7d4b20" type="script" releaseDate="20261112">
-         <title>Masters of PixInsight V8 Scripts v1.7.0</title>
+      <package fileName="MoPV8Scripts-1.7.1.tar.gz" sha1="e57559a41c2aa0826c680c4733d1d17116830e42" type="script" releaseDate="20261115">
+         <title>Masters of PixInsight V8 Scripts v1.7.1</title>
          <description>
-            <p>v1.7.0 — New: AnnotationFrame, ported to V8. Adds a frame, title and
-            bottom text columns to an image, with a new &quot;Create new image (keep
-            original unchanged)&quot; checkbox. 30 scripts total.</p>
+            <p>v1.7.1 — Dark Structure Enhance: the preview now matches the full-size
+            result more closely (its wavelet layers are scaled to the downsampled
+            preview), and you can drag to pan in the preview pane. 30 scripts total.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="MastersOfPixInsight" timestamp="2026-11-12T21:05:57.467Z" encoding="Base64">Q/nxEJswWwjDx9neopt5poSTjxC+8W2CGd051ahIUK2MvAyox6K0V0sc+7SfsTn7n1cPGEb4XxZP3NLBMb9iCg==</Signature>
+<Signature developerId="MastersOfPixInsight" timestamp="2026-11-15T19:54:31.273Z" encoding="Base64">mm96zqKJumZaX0gXo3tA7IZzTXDpdTTNieeeCeL8TkBUZniRKaLtG5UOQYd5K2tbOv//7JcgFHGIMQl91vhHDA==</Signature>
