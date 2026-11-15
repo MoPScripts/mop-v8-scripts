@@ -5,14 +5,14 @@
       Masters of PixInsight (www.mastersofpixinsight.com).</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:2.0.0">
-      <package fileName="MoPV8Scripts-1.7.1.tar.gz" sha1="e57559a41c2aa0826c680c4733d1d17116830e42" type="script" releaseDate="20261115">
-         <title>Masters of PixInsight V8 Scripts v1.7.1</title>
+      <package fileName="MoPV8Scripts-1.7.2.tar.gz" sha1="16ba566c7d228317811045dd67f3492c10d4ff51" type="script" releaseDate="20261115">
+         <title>Masters of PixInsight V8 Scripts v1.7.2</title>
          <description>
-            <p>v1.7.1 — Dark Structure Enhance: the preview now matches the full-size
-            result more closely (its wavelet layers are scaled to the downsampled
-            preview), and you can drag to pan in the preview pane. 30 scripts total.</p>
+            <p>v1.7.2 — Orton Glow 1.1: the preview now has zoom in / zoom out / 1:1
+            and a Show Before / Show After button; the glow image is rebuilt
+            fresh each time and closes with the dialog. 30 scripts total.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="MastersOfPixInsight" timestamp="2026-11-15T19:54:31.273Z" encoding="Base64">mm96zqKJumZaX0gXo3tA7IZzTXDpdTTNieeeCeL8TkBUZniRKaLtG5UOQYd5K2tbOv//7JcgFHGIMQl91vhHDA==</Signature>
+<Signature developerId="MastersOfPixInsight" timestamp="2026-11-15T20:25:31.199Z" encoding="Base64">Cjddq47IBTUg4W0MGs8aBAvo9WUo+M9ONbvD8r3c6r/PtMXbVHXg8Gm1fTCzF3XEdeyzDO7Tu+2KHfu3oI5KDQ==</Signature>
