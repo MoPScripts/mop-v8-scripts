@@ -5,14 +5,16 @@
       Masters of PixInsight (www.mastersofpixinsight.com).</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:2.0.0">
-      <package fileName="MoPV8Scripts-1.7.3.tar.gz" sha1="76706c304dd1317025258b8f8e5165fea341aeda" type="script" releaseDate="20261206">
-         <title>Masters of PixInsight V8 Scripts v1.7.3</title>
+      <package fileName="MoPV8Scripts-1.7.4.tar.gz" sha1="605430154d22963e1c69649eabece488e120d15f" type="script" releaseDate="20261210">
+         <title>Masters of PixInsight V8 Scripts v1.7.4</title>
          <description>
-            <p>v1.7.3 — Dark Structure Enhance removed. It is an original PixInsight
-            PTeam script, and the PTeam is looking at including a preview in a
-            coming release. 29 scripts total.</p>
+            <p>v1.7.4 — RatioCrop: drop a saved process icon on any open image to crop
+            it right away, like DynamicCrop (same-size images get the identical
+            crop, other sizes the same proportional crop). New &quot;Apply to all open
+            images of the same size&quot; option. Apply closes the dialog again.
+            29 scripts total.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="MastersOfPixInsight" timestamp="2026-12-06T16:19:36.549Z" encoding="Base64">j2cEGSjC8RoScOjYpnMAWvgRTBKEP+u8fAR4s9FhtN3G1TuReGvgFQ74TiVUgP4DZe+mXroZK5I9EPuqoP+zDg==</Signature>
+<Signature developerId="MastersOfPixInsight" timestamp="2026-12-10T21:37:14.973Z" encoding="Base64">4AOGmrf1Uvd4ofc0lXDoE6crtWrg+ujQ5MG5NvUIqxdcwC5PedHKFSLgtLGGZoaNN5Ld37Zsq0/9NFqIZMuACw==</Signature>
