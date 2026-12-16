@@ -5,16 +5,15 @@
       Masters of PixInsight (www.mastersofpixinsight.com).</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:2.0.0">
-      <package fileName="MoPV8Scripts-1.7.5.tar.gz" sha1="a0c90bf6d095c62d933b650df420ff10544824d0" type="script" releaseDate="20261215">
-         <title>Masters of PixInsight V8 Scripts v1.7.5</title>
+      <package fileName="MoPV8Scripts-1.7.6.tar.gz" sha1="bc5ab7aa81e1cf6fa3b84e2590fa7dfb7d2f4002" type="script" releaseDate="20261215">
+         <title>Masters of PixInsight V8 Scripts v1.7.6</title>
          <description>
-            <p>v1.7.5 — New: Narrowband Auto Combine. Detects your HA, S2 and O3
-            masters from their FILTER keyword or view name and builds SHO, HOO
-            and other narrowband palettes, with a live preview, editable
-            expressions, optional Linear Fit and a Generate All Palettes button.
-            30 scripts total.</p>
+            <p>v1.7.6 — Narrowband Auto Combine: new optional RGB Stars section. Turn it
+            on and Execute also builds a linear color image named RGB from your
+            R, G and B masters, for stars. Broadband masters no longer appear in
+            the HA/S2/O3 lists. 30 scripts total.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="MastersOfPixInsight" timestamp="2026-12-16T00:25:04.309Z" encoding="Base64">iFTqQ/22xAqeWv4WpF408SE+i9c2UZLV4BcArBzmurk+ey+aOTAd3Gy7G0Vw0xTTdb5Csq0fa7mit1Lxqc6iAg==</Signature>
+<Signature developerId="MastersOfPixInsight" timestamp="2026-12-16T00:53:36.192Z" encoding="Base64">WktjD0+Ukqu4kJzYGQkCpQU7zaEtl2Yf1WWP+/HwKxjFEI7bJEW8jxIiYf7iOD8j7g7wEE+l40bX9P1fSJ8KDg==</Signature>
