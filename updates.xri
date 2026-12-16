@@ -5,15 +5,15 @@
       Masters of PixInsight (www.mastersofpixinsight.com).</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:2.0.0">
-      <package fileName="MoPV8Scripts-1.7.6.tar.gz" sha1="bc5ab7aa81e1cf6fa3b84e2590fa7dfb7d2f4002" type="script" releaseDate="20261215">
-         <title>Masters of PixInsight V8 Scripts v1.7.6</title>
+      <package fileName="MoPV8Scripts-1.7.7.tar.gz" sha1="3b6b16b74221bda3ea77467a970f787a3e7575a7" type="script" releaseDate="20261215">
+         <title>Masters of PixInsight V8 Scripts v1.7.7</title>
          <description>
-            <p>v1.7.6 — Narrowband Auto Combine: new optional RGB Stars section. Turn it
-            on and Execute also builds a linear color image named RGB from your
-            R, G and B masters, for stars. Broadband masters no longer appear in
-            the HA/S2/O3 lists. 30 scripts total.</p>
+            <p>v1.7.7 — Fixes a Windows update error (&quot;Unable to delete file ...
+            Access is denied&quot;) caused by NarrowbandAutoCombine_V8.js being
+            packaged as read-only in 1.7.5 and 1.7.6. No script changes.
+            30 scripts total.</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="MastersOfPixInsight" timestamp="2026-12-16T00:53:36.192Z" encoding="Base64">WktjD0+Ukqu4kJzYGQkCpQU7zaEtl2Yf1WWP+/HwKxjFEI7bJEW8jxIiYf7iOD8j7g7wEE+l40bX9P1fSJ8KDg==</Signature>
+<Signature developerId="MastersOfPixInsight" timestamp="2026-12-16T02:43:55.993Z" encoding="Base64">/eXI7ygyi3kwDOPDECslftR9Qfj5EZSdAdVmS2cT6Vp/AyPeUTLBDtYsRp1tQ8OsTeHq3rh2e24bvcJMEzAjDg==</Signature>
